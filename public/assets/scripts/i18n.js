@@ -67,8 +67,8 @@ const i18n = {
             <div class="legal-content">
                 <h2>Livria — Terms and Conditions</h2>
                 <p><strong>Last updated:</strong> May 12, 2026 · <strong>Version:</strong> 1.3</p>
-                <p><strong>Company:</strong> Defontes S.A.C. · <strong>Product:</strong> Livria mobile application · <strong>Contact:</strong> support@defontes.com · <strong>Address:</strong> Av. República de Chile 661, Lima, Peru</p>
-                <p>Welcome. These Terms govern use of the Livria mobile application and related services provided by Defontes S.A.C. By registering or using the Service you confirm that you have read and accept these Terms and the Privacy Policy. If you do not agree, do not use the Service.</p>
+                <p><strong>Company:</strong> BERSS S.A.C. · <strong>Product:</strong> Livria mobile application · <strong>Contact:</strong> support@BERSS.com · <strong>Address:</strong> Av. República de Chile 661, Lima, Peru</p>
+                <p>Welcome. These Terms govern use of the Livria mobile application and related services provided by BERSS S.A.C. By registering or using the Service you confirm that you have read and accept these Terms and the Privacy Policy. If you do not agree, do not use the Service.</p>
                 <h3>1. Definitions</h3>
                 <ul>
                     <li><strong>Service / Platform:</strong> the Livria app and its features (catalog, cart, orders, profile, communities, notifications, and similar).</li>
@@ -77,11 +77,11 @@ const i18n = {
                     <li><strong>Order:</strong> a purchase request placed through the Platform.</li>
                     <li><strong>Coverage area (physical delivery):</strong> Metropolitan Lima, Peru, unless the checkout flow states otherwise.</li>
                 </ul>
-                <p><strong>Platform scope:</strong> The Livria consumer app covered by these Terms is provided for <strong>Android</strong> (for example via APK or other distribution channels published by Defontes). A native <strong>iOS</strong> client (App Store / TestFlight) is <strong>out of scope</strong> for the current release; any future iOS offering would require an explicit update to these Terms or to the <a href="acuerdo-saas.html" target="_blank" rel="noopener">SaaS Agreement</a>.</p>
+                <p><strong>Platform scope:</strong> The Livria consumer app covered by these Terms is provided for <strong>Android</strong> (for example via APK or other distribution channels published by BERSS). A native <strong>iOS</strong> client (App Store / TestFlight) is <strong>out of scope</strong> for the current release; any future iOS offering would require an explicit update to these Terms or to the <a href="acuerdo-saas.html" target="_blank" rel="noopener">SaaS Agreement</a>.</p>
                 <h3>2. Account and security</h3>
                 <p>You must provide truthful data and keep your username and password confidential. You are responsible for activity under your account. Report unauthorized use without delay. The app may use local storage on your device (preferences or session) for proper operation.</p>
                 <h3>3. Privacy and data</h3>
-                <p>Processing of personal data is described in the Privacy Policy (Part II), which forms part of these Terms. Defontes processes data in accordance with Peruvian Law No. 29733 and its regulations.</p>
+                <p>Processing of personal data is described in the Privacy Policy (Part II), which forms part of these Terms. BERSS processes data in accordance with Peruvian Law No. 29733 and its regulations.</p>
                 <h3>4. Maps and location</h3>
                 <p>If you use store map or location features (e.g. Google Maps), you also accept that provider’s applicable terms and policies in addition to these Terms.</p>
                 <h3>5. Device permissions</h3>
@@ -92,34 +92,34 @@ const i18n = {
                 <h3>6. Payments (bank transfer — CCI)</h3>
                 <p>Payments for products or the community plan are made by manual bank transfer to the CCI shown in the app. Livria does not integrate in-app card payment gateways and does not store full card numbers or CVV. You are responsible for transferring correctly and on time. Bank fees are borne by you unless mandatory law says otherwise.</p>
                 <h3>7. Orders and logistics</h3>
-                <p>Order status may be updated operationally by the team; real-time GPS tracking or integration with courier third parties is not guaranteed unless expressly stated in the app. Physical book delivery is limited to Metropolitan Lima. Outside that area, Defontes is not obliged to process physical deliveries.</p>
+                <p>Order status may be updated operationally by the team; real-time GPS tracking or integration with courier third parties is not guaranteed unless expressly stated in the app. Physical book delivery is limited to Metropolitan Lima. Outside that area, BERSS is not obliged to process physical deliveries.</p>
                 <h3>8. Plans and communities</h3>
                 <p>The Service includes a free tier and a paid tier for community features (as shown in the app). Specific features may change; material changes will be communicated with the legal notice period stated in these Terms.</p>
                 <h3>9. Intellectual property</h3>
-                <p>Livria’s brand, design, and software belong to Defontes or its licensors. Rights in the works sold belong to authors and publishers; Livria acts as an intermediary where applicable.</p>
+                <p>Livria’s brand, design, and software belong to BERSS or its licensors. Rights in the works sold belong to authors and publishers; Livria acts as an intermediary where applicable.</p>
                 <h3>10. Minors</h3>
                 <p>The Service is not directed at children under 13. If you are under 18, you must have a parent or legal guardian’s authorization to register and make purchases.</p>
                 <h3>11. Suspension and termination</h3>
                 <p>We may suspend or terminate access for serious breach or other causes under law and the SaaS Agreement. After termination, you have 30 calendar days to export your data from the app where the feature is available.</p>
                 <h3>12. Limitation of liability</h3>
-                <p>To the maximum extent allowed by Peruvian law, Defontes is not liable for indirect damages or lost profit except where mandatory law provides otherwise. This does not limit non-waivable consumer rights under Peruvian Law No. 29571.</p>
+                <p>To the maximum extent allowed by Peruvian law, BERSS is not liable for indirect damages or lost profit except where mandatory law provides otherwise. This does not limit non-waivable consumer rights under Peruvian Law No. 29571.</p>
                 <h3>13. Law and jurisdiction</h3>
                 <p>These Terms are governed by the laws of Peru. Disputes are subject to the competent courts of Lima, unless mandatory law provides otherwise.</p>
                 <h3>14. Contact</h3>
-                <p>support@defontes.com · Av. República de Chile 661, Lima, Peru.</p>
+                <p>support@BERSS.com · Av. República de Chile 661, Lima, Peru.</p>
                 <h3>Full contractual framework</h3>
                 <p>These Terms are complemented by the full <a href="acuerdo-saas.html" target="_blank" rel="noopener">Livria SaaS Agreement</a>, which sets out the main contractual framework. We encourage you to read it before accepting.</p>
                 <p><strong>Acceptance:</strong> by checking the acceptance box at registration you confirm that you have read these Terms, the Privacy Policy, and the full SaaS Agreement.</p>
-                <p>Livria © 2026 Defontes S.A.C. · Terms and Privacy summary v1.3</p>
+                <p>Livria © 2026 BERSS S.A.C. · Terms and Privacy summary v1.3</p>
             </div>
         `,
         "legal.privacy.content": `
             <div class="legal-content">
                 <h2>Livria — Privacy Policy</h2>
                 <p><strong>Last updated:</strong> May 12, 2026 · <strong>Version:</strong> 1.2</p>
-                <p>Defontes S.A.C. explains how we process your personal data when you use the Livria app, in accordance with Peruvian Law No. 29733 (Personal Data Protection) and its regulations.</p>
+                <p>BERSS S.A.C. explains how we process your personal data when you use the Livria app, in accordance with Peruvian Law No. 29733 (Personal Data Protection) and its regulations.</p>
                 <h3>1. Data controller</h3>
-                <p>Defontes S.A.C., Metropolitan Lima, Peru. Contact: support@defontes.com</p>
+                <p>BERSS S.A.C., Metropolitan Lima, Peru. Contact: support@BERSS.com</p>
                 <h3>2. Data we may process</h3>
                 <ul>
                     <li><strong>Identity and account:</strong> visible name or nickname, email, username, password (stored securely).</li>
@@ -147,13 +147,13 @@ const i18n = {
                 <h3>9. Transfers</h3>
                 <p>We do not sell your personal data. We may share it with providers who help us operate the Service (hosting, messaging, etc.) under confidentiality duties, or when a competent authority requires it.</p>
                 <h3>10. Data subject rights (ARCO and others)</h3>
-                <p>You may exercise access, rectification, cancellation, opposition, and other rights recognized by Peruvian law by writing to support@defontes.com. We will respond within a maximum of 20 business days as set by Law No. 29733.</p>
+                <p>You may exercise access, rectification, cancellation, opposition, and other rights recognized by Peruvian law by writing to support@BERSS.com. We will respond within a maximum of 20 business days as set by Law No. 29733.</p>
                 <h3>11. Minors</h3>
                 <p>The Service is not directed at children under 13. We do not knowingly collect data from children. Users aged 13–17 must have legal guardian authorization.</p>
                 <h3>12. Changes</h3>
                 <p>We will publish the updated version in the app and/or channels indicated. Material changes will be communicated with the notice stated in the Terms.</p>
                 <h3>13. Contact</h3>
-                <p>support@defontes.com · Av. República de Chile 661, Lima, Peru.</p>
+                <p>support@BERSS.com · Av. República de Chile 661, Lima, Peru.</p>
                 <p>The full <a href="acuerdo-saas.html" target="_blank" rel="noopener">SaaS Agreement</a> contains additional provisions on data protection.</p>
             </div>
         `,
@@ -185,7 +185,7 @@ const i18n = {
                 <p>We may update this Cookies Policy from time to time in order to reflect changes to the cookies we use for operational, legal or regulatory reasons.</p>
         
                 <h3>6. Contact Us</h3>
-                <p>If you have questions about our use of cookies, please email us at <strong>support@defontes.com</strong>.</p>
+                <p>If you have questions about our use of cookies, please email us at <strong>support@BERSS.com</strong>.</p>
             </div>
         `,
         "legal.complaints.content": `
@@ -222,7 +222,7 @@ const i18n = {
                     <div class="contact__form-row contact__form-row--consent">
                         <div class="contact__checkbox-group">
                             <input type="checkbox" id="complaintConsent" class="contact__checkbox" required>
-                            <label for="complaintConsent" class="contact__checkbox-label">I agree to share my personal information with the Defontes Livria team</label>
+                            <label for="complaintConsent" class="contact__checkbox-label">I agree to share my personal information with the BERSS Livria team</label>
                         </div>
                         <button type="button" id="complaintsSubmitBtn" class="btn btn--submit">SEND</button>
                     </div>
@@ -374,8 +374,8 @@ const i18n = {
             <div class="legal-content">
                 <h2>Livria — Términos y Condiciones</h2>
                 <p><strong>Última actualización:</strong> 12 de mayo de 2026 · <strong>Versión:</strong> 1.3</p>
-                <p><strong>Empresa:</strong> Defontes S.A.C. · <strong>Producto:</strong> aplicación móvil Livria · <strong>Contacto:</strong> support@defontes.com · <strong>Domicilio:</strong> Av. República de Chile 661, Lima, Perú</p>
-                <p>Bienvenido/a. Estos Términos regulan el uso de la aplicación móvil Livria y los servicios asociados, prestados por Defontes S.A.C. Al registrarte o usar el Servicio declaras haber leído y aceptado estos Términos y la Política de privacidad. Si no estás de acuerdo, no utilices el Servicio.</p>
+                <p><strong>Empresa:</strong> BERSS S.A.C. · <strong>Producto:</strong> aplicación móvil Livria · <strong>Contacto:</strong> support@BERSS.com · <strong>Domicilio:</strong> Av. República de Chile 661, Lima, Perú</p>
+                <p>Bienvenido/a. Estos Términos regulan el uso de la aplicación móvil Livria y los servicios asociados, prestados por BERSS S.A.C. Al registrarte o usar el Servicio declaras haber leído y aceptado estos Términos y la Política de privacidad. Si no estás de acuerdo, no utilices el Servicio.</p>
                 <h3>1. Definiciones</h3>
                 <ul>
                     <li><strong>Servicio / Plataforma:</strong> la aplicación Livria y sus funciones (catálogo, carrito, pedidos, perfil, comunidades, notificaciones, etc.).</li>
@@ -384,11 +384,11 @@ const i18n = {
                     <li><strong>Pedido:</strong> solicitud de compra de productos realizada a través de la Plataforma.</li>
                     <li><strong>Zona de cobertura (entrega física):</strong> Lima Metropolitana, Perú, salvo indicación distinta en el flujo de compra.</li>
                 </ul>
-                <p><strong>Alcance de plataformas:</strong> la aplicación Livria regulada por estos Términos se ofrece para <strong>Android</strong> (por ejemplo mediante APK u otros canales publicados por Defontes). Un cliente nativo para <strong>iOS</strong> (App Store / TestFlight) <strong>no forma parte del alcance</strong> de la versión actual; un eventual despliegue en iOS requeriría actualizar expresamente estos documentos o el <a href="acuerdo-saas.html" target="_blank" rel="noopener">Acuerdo SaaS</a>.</p>
+                <p><strong>Alcance de plataformas:</strong> la aplicación Livria regulada por estos Términos se ofrece para <strong>Android</strong> (por ejemplo mediante APK u otros canales publicados por BERSS). Un cliente nativo para <strong>iOS</strong> (App Store / TestFlight) <strong>no forma parte del alcance</strong> de la versión actual; un eventual despliegue en iOS requeriría actualizar expresamente estos documentos o el <a href="acuerdo-saas.html" target="_blank" rel="noopener">Acuerdo SaaS</a>.</p>
                 <h3>2. Cuenta y seguridad</h3>
                 <p>Debes proporcionar datos veraces y mantener la confidencialidad de tu usuario y contraseña. Eres responsable de las actividades realizadas con tu cuenta. Notifica de inmediato cualquier uso no autorizado. La aplicación puede usar almacenamiento local en tu dispositivo (preferencias o sesión) para el correcto funcionamiento del Servicio.</p>
                 <h3>3. Privacidad y datos</h3>
-                <p>El tratamiento de datos personales se describe en la Política de Privacidad (Parte II), que forma parte de estos Términos. Defontes trata los datos conforme a la Ley N.° 29733 y su normativa.</p>
+                <p>El tratamiento de datos personales se describe en la Política de Privacidad (Parte II), que forma parte de estos Términos. BERSS trata los datos conforme a la Ley N.° 29733 y su normativa.</p>
                 <h3>4. Mapas y ubicación</h3>
                 <p>Si utilizas la función de mapa o ubicación de tienda (Google Maps), aceptas las condiciones y políticas aplicables de Google además de estos Términos.</p>
                 <h3>5. Permisos del dispositivo</h3>
@@ -397,36 +397,36 @@ const i18n = {
                     <li><strong>Ubicación:</strong> solo en relación con funciones que lo requieran (mapa de tienda o rutas).</li>
                 </ul>
                 <h3>6. Pagos (transferencia interbancaria — CCI)</h3>
-                <p>Los pagos de productos o del plan de comunidades se realizan mediante transferencia bancaria manual al CCI indicado en la app. Livria no integra pasarelas de pago con tarjeta y no almacena número completo de tarjeta ni CVV. Eres responsable de realizar la transferencia correctamente y en los plazos indicados. Las comisiones bancarias son ajenas a Defontes salvo lo que imponga la ley imperativa.</p>
+                <p>Los pagos de productos o del plan de comunidades se realizan mediante transferencia bancaria manual al CCI indicado en la app. Livria no integra pasarelas de pago con tarjeta y no almacena número completo de tarjeta ni CVV. Eres responsable de realizar la transferencia correctamente y en los plazos indicados. Las comisiones bancarias son ajenas a BERSS salvo lo que imponga la ley imperativa.</p>
                 <h3>7. Pedidos y logística</h3>
-                <p>Los estados del pedido pueden actualizarse de forma operativa por el equipo; no se garantiza rastreo GPS en tiempo real ni integración con terceros de courier salvo indicación expresa en la app. La entrega de libros físicos se circunscribe a Lima Metropolitana. Fuera de ella, Defontes no está obligada a procesar entregas físicas.</p>
+                <p>Los estados del pedido pueden actualizarse de forma operativa por el equipo; no se garantiza rastreo GPS en tiempo real ni integración con terceros de courier salvo indicación expresa en la app. La entrega de libros físicos se circunscribe a Lima Metropolitana. Fuera de ella, BERSS no está obligada a procesar entregas físicas.</p>
                 <h3>8. Planes y comunidades</h3>
                 <p>El Servicio incluye un plan gratuito y un plan de pago para funciones de comunidades (según lo mostrado en la app). Las funciones concretas pueden actualizarse; los cambios sustanciales se comunicarán con la antelación legal prevista.</p>
                 <h3>9. Propiedad intelectual</h3>
-                <p>La marca, diseño y software de Livria son de Defontes o sus licenciantes. Los derechos sobre las obras comercializadas corresponden a autores y editoriales; Livria actúa como intermediario en la medida que corresponda.</p>
+                <p>La marca, diseño y software de Livria son de BERSS o sus licenciantes. Los derechos sobre las obras comercializadas corresponden a autores y editoriales; Livria actúa como intermediario en la medida que corresponda.</p>
                 <h3>10. Menores de edad</h3>
                 <p>El Servicio no está dirigido a personas menores de 13 años. Si eres menor de 18 años, debes contar con la autorización de tu padre, madre o tutor legal para registrarte y realizar compras.</p>
                 <h3>11. Suspensión y terminación</h3>
                 <p>Podemos suspender o terminar el acceso ante incumplimientos graves o por las causas previstas en la normativa y en el Acuerdo SaaS. Tras la terminación, dispondrás de 30 días calendario para exportar tus datos desde la app.</p>
                 <h3>12. Limitación de responsabilidad</h3>
-                <p>En la medida máxima permitida por la ley peruana, Defontes no responde por daños indirectos o lucro cesante salvo disposición legal en contrario. Lo anterior no limita los derechos irrenunciables del consumidor reconocidos por la Ley N.° 29571, Código de Protección y Defensa del Consumidor.</p>
+                <p>En la medida máxima permitida por la ley peruana, BERSS no responde por daños indirectos o lucro cesante salvo disposición legal en contrario. Lo anterior no limita los derechos irrenunciables del consumidor reconocidos por la Ley N.° 29571, Código de Protección y Defensa del Consumidor.</p>
                 <h3>13. Ley y jurisdicción</h3>
                 <p>Estos Términos se rigen por las leyes del Perú. Las controversias se someten a los tribunales competentes de Lima, salvo norma imperativa en contrario.</p>
                 <h3>14. Contacto</h3>
-                <p>support@defontes.com · Av. República de Chile 661, Lima, Perú.</p>
+                <p>support@BERSS.com · Av. República de Chile 661, Lima, Perú.</p>
                 <h3>Marco contractual completo</h3>
                 <p>Estos Términos se complementan con el <a href="acuerdo-saas.html" target="_blank" rel="noopener">Acuerdo SaaS completo de Livria</a>, que constituye el marco contractual principal. Te recomendamos leerlo antes de aceptar.</p>
                 <p><strong>Aceptación:</strong> al marcar la casilla de aceptación en el registro confirmas haber leído estos Términos, la Política de Privacidad y el Acuerdo SaaS completo.</p>
-                <p>Livria © 2026 Defontes S.A.C. · Resumen Términos y Privacidad v1.3</p>
+                <p>Livria © 2026 BERSS S.A.C. · Resumen Términos y Privacidad v1.3</p>
             </div>
         `,
         "legal.privacy.content": `
             <div class="legal-content">
                 <h2>Livria — Política de Privacidad</h2>
                 <p><strong>Última actualización:</strong> 12 de mayo de 2026 · <strong>Versión:</strong> 1.2</p>
-                <p>Defontes S.A.C. describe cómo tratamos tus datos personales cuando usas la aplicación Livria, de conformidad con la Ley N.° 29733, Ley de Protección de Datos Personales del Perú, y su Reglamento.</p>
+                <p>BERSS S.A.C. describe cómo tratamos tus datos personales cuando usas la aplicación Livria, de conformidad con la Ley N.° 29733, Ley de Protección de Datos Personales del Perú, y su Reglamento.</p>
                 <h3>1. Responsable del tratamiento</h3>
-                <p>Defontes S.A.C., Lima Metropolitana, Perú. Contacto: support@defontes.com</p>
+                <p>BERSS S.A.C., Lima Metropolitana, Perú. Contacto: support@BERSS.com</p>
                 <h3>2. Datos que podemos tratar</h3>
                 <ul>
                     <li><strong>Identificación y cuenta:</strong> nombre o apodo visible, correo, usuario, contraseña (almacenada de forma protegida).</li>
@@ -454,13 +454,13 @@ const i18n = {
                 <h3>9. Cesiones</h3>
                 <p>No vendemos tus datos personales. Podremos comunicarlos a proveedores que nos ayuden a operar el Servicio (hosting, mensajería, etc.) bajo obligaciones de confidencialidad, o cuando una autoridad competente lo exija.</p>
                 <h3>10. Derechos del titular (ARCO y otros)</h3>
-                <p>Puedes ejercer derechos de acceso, rectificación, cancelación, oposición y los demás que la ley peruana reconozca, escribiendo a support@defontes.com. Responderemos en un plazo máximo de 20 días hábiles conforme a la Ley N.° 29733.</p>
+                <p>Puedes ejercer derechos de acceso, rectificación, cancelación, oposición y los demás que la ley peruana reconozca, escribiendo a support@BERSS.com. Responderemos en un plazo máximo de 20 días hábiles conforme a la Ley N.° 29733.</p>
                 <h3>11. Menores</h3>
                 <p>El Servicio no está dirigido a menores de 13 años. No recopilamos datos de menores a sabiendas. Usuarios entre 13 y 17 años deben contar con autorización de su tutor legal.</p>
                 <h3>12. Cambios</h3>
                 <p>Publicaremos la versión actualizada en la app y/o canales indicados. Cambios relevantes se comunicarán con la antelación prevista en los Términos y Condiciones.</p>
                 <h3>13. Contacto</h3>
-                <p>support@defontes.com · Av. República de Chile 661, Lima, Perú.</p>
+                <p>support@BERSS.com · Av. República de Chile 661, Lima, Perú.</p>
                 <p>El <a href="acuerdo-saas.html" target="_blank" rel="noopener">Acuerdo SaaS</a> incluye disposiciones adicionales sobre protección de datos.</p>
             </div>
         `,
@@ -492,7 +492,7 @@ const i18n = {
                 <p>Podemos actualizar esta Política de Cookies periódicamente para reflejar cambios en las cookies que utilizamos por razones operativas, legales o reglamentarias.</p>
         
                 <h3>6. Contacto</h3>
-                <p>Si tienes dudas sobre el uso de cookies, escríbenos a <strong>support@defontes.com</strong>.</p>
+                <p>Si tienes dudas sobre el uso de cookies, escríbenos a <strong>support@BERSS.com</strong>.</p>
             </div>
         `,
         "legal.complaints.content": `
@@ -529,7 +529,7 @@ const i18n = {
                     <div class="contact__form-row contact__form-row--consent">
                         <div class="contact__checkbox-group">
                             <input type="checkbox" id="complaintConsent" class="contact__checkbox" required>
-                            <label for="complaintConsent" class="contact__checkbox-label">Acepto compartir mi información personal con el equipo de Defontes Livria</label>
+                            <label for="complaintConsent" class="contact__checkbox-label">Acepto compartir mi información personal con el equipo de BERSS Livria</label>
                         </div>
                         <button type="button" id="complaintsSubmitBtn" class="btn btn--submit">ENVIAR</button>
                     </div>
